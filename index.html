@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dev Shree Enterprises — mustard oil and edible oil products. Contact us for product and business enquiries.">
+  <meta name="theme-color" content="#17251b">
+  <title>Dev Shree Enterprises | Premium Mustard Oil</title>
+  <style>
+    :root{--ink:#17251b;--green:#263d2d;--gold:#d7a83e;--cream:#f7f3e9;--paper:#fffdf8;--muted:#6e756b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(23,37,27,.97);color:#fff;border-bottom:1px solid #ffffff20}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.4px}
+    .logo{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--ink);font-weight:900;font-size:19px}
+    .brand small{display:block;color:#d9d7c9;font-size:10px;letter-spacing:2px;font-weight:600}
+    nav{display:flex;gap:25px;font-size:13px;color:#f5f0e5}nav a:hover{color:var(--gold)}
+    .menu{display:none;background:none;border:1px solid #ffffff66;color:white;padding:8px 11px;border-radius:7px}
+    .hero{background:radial-gradient(circle at 78% 44%,#52633a 0,#293e2e 28%,#17251b 67%);color:white;overflow:hidden}
+    .hero-grid{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:70px 0}
+    .eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800}
+    h1{font-family:Georgia,serif;font-size:clamp(43px,6vw,72px);line-height:1.04;margin:17px 0 22px;font-weight:500;letter-spacing:-1.8px}
+    .hero p{max-width:520px;color:#e0e5d9;font-size:17px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-block;padding:13px 21px;border-radius:4px;font-weight:800;font-size:13px;letter-spacing:.3px}
+    .btn-gold{background:var(--gold);color:#17251b}.btn-outline{border:1px solid #ffffff8c;color:white}
+    .hero-art{min-height:390px;display:grid;place-items:center;position:relative}
+    .halo{width:min(390px,90%);aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#d5a63d,#f4d982 45%,#a96c1e);display:grid;place-items:center;box-shadow:0 30px 90px #0005;position:relative}
+    .halo:before{content:"";position:absolute;inset:18px;border:1px solid #fff9;border-radius:50%}
+    .bottle{width:140px;height:260px;background:linear-gradient(90deg,#8b4e12,#d49b2e 22%,#f3d16a 48%,#a86618 80%,#6f3d0d);border-radius:23px 23px 30px 30px;position:relative;box-shadow:18px 25px 35px #4c2c0c77;transform:rotate(-7deg)}
+    .bottle:before{content:"";position:absolute;width:65px;height:36px;background:#243b2b;top:-30px;left:38px;border-radius:7px 7px 2px 2px}
+    .bottle:after{content:"DEV SHREE\\A MUSTARD OIL\\A  PURE & QUALITY FOCUSED";white-space:pre;position:absolute;left:10px;right:10px;top:88px;background:#f8edc9;color:#243b2b;text-align:center;padding:17px 4px;font-family:Georgia,serif;font-size:12px;font-weight:bold;line-height:1.7;border:2px solid #b8872d}
+    .art-leaf{position:absolute;font-size:75px;filter:drop-shadow(0 10px 8px #0003)}.leaf1{top:25px;right:12px;transform:rotate(30deg)}.leaf2{bottom:20px;left:8px;transform:rotate(-35deg)}
+    section{padding:85px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section-head .eyebrow{color:#a77a21}
+    h2{font:500 clamp(32px,4vw,46px)/1.15 Georgia,serif;margin:10px 0 13px}.section-head p{color:var(--muted);margin:0}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-visual{min-height:350px;border-radius:8px;background:linear-gradient(140deg,#314b35,#17251b);display:grid;place-items:center;position:relative;overflow:hidden;color:#f7e4a8}
+    .about-visual:before,.about-visual:after{content:"";position:absolute;border:1px solid #d7a83e77;border-radius:50%;width:280px;height:280px}
+    .about-visual:after{width:220px;height:220px}.grain{font-size:100px;z-index:1}
+    .about-visual span{position:absolute;bottom:28px;letter-spacing:4px;font-size:11px}
+    .about-copy p{color:#626a60}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.check{font-size:13px;font-weight:700}.check:before{content:"✓";color:#a77a21;font-size:18px;margin-right:8px}
+    .products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{border:1px solid #e8e2d5;background:white;border-radius:7px;overflow:hidden}
+    .product-art{height:220px;display:grid;place-items:center;background:linear-gradient(145deg,#f1e7c9,#fff9e9);position:relative}
+    .mini-bottle{height:145px;width:78px;border-radius:12px 12px 17px 17px;background:linear-gradient(90deg,#9a5d17,#e0b44e,#9a5d17);position:relative;box-shadow:8px 12px 18px #5a3c1833}
+    .mini-bottle:before{content:"";position:absolute;width:36px;height:22px;background:#263d2d;top:-18px;left:21px;border-radius:4px}
+    .mini-bottle:after{content:"DEV SHREE\\A MUSTARD OIL";white-space:pre;position:absolute;top:50px;left:5px;right:5px;background:#fff2c9;text-align:center;padding:8px 1px;font: bold 9px/1.5 Georgia;color:#263d2d}
+    .product-body{padding:20px}.product-body h3{font:22px Georgia;margin:0 0 7px}.product-body p{font-size:13px;color:var(--muted);margin:0}
+    .gallery{background:var(--cream)}.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:190px 190px;gap:14px}
+    .tile{border-radius:7px;display:flex;align-items:end;padding:20px;color:white;font:22px Georgia;background:linear-gradient(145deg,#3d5738,#17251b);position:relative;overflow:hidden}
+    .tile:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #e4c46b88;border-radius:50%;right:-35px;top:-55px}
+    .tile:after{content:"";position:absolute;width:120px;height:120px;border:1px solid #e4c46b66;border-radius:50%;right:0;top:-25px}
+    .tile span{z-index:1}.tile:first-child{grid-row:span 2;background:linear-gradient(145deg,#c18a27,#6a4819)}
+    .tile:nth-child(2){background:linear-gradient(145deg,#556c3d,#253d2a)}.tile:nth-child(3){background:linear-gradient(145deg,#d1a43d,#77521c)}.tile:nth-child(4){background:linear-gradient(145deg,#354d39,#18281d)}.tile:nth-child(5){background:linear-gradient(145deg,#9a7130,#4c381b)}
+    .contact{background:#17251b;color:white}.contact .section-head p{color:#c9d0c5}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}
+    .contact-info p{color:#d5dbd0}.contact-line{padding:14px 0;border-bottom:1px solid #ffffff25}.contact-line b{display:block;color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase}
+    form{background:#fff;color:var(--ink);padding:27px;border-radius:7px;display:grid;gap:13px}label{font-size:12px;font-weight:800}input,textarea{width:100%;padding:12px;border:1px solid #ddd7ca;border-radius:4px;font:14px Arial}textarea{min-height:110px;resize:vertical}
+    button.submit{border:0;cursor:pointer;background:var(--gold);padding:14px;font-weight:800;color:var(--ink);border-radius:4px}
+    footer{background:#101a13;color:#cbd1c6;padding:25px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#17251b;padding:20px;flex-direction:column;gap:15px}.nav.open nav{display:flex}.menu{display:block}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:55px 0}.hero-art{min-height:310px}.halo{width:290px}.bottle{transform:scale(.82) rotate(-7deg)}section{padding:65px 0}.products-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}.tile:first-child{grid-row:span 2}.checks{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+  <a class="brand" href="#home"><span class="logo">DS</span><span>DEV SHREE ENTERPRISES<small>QUALITY • TRUST • TRADITION</small></span></a>
+  <nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Products</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+  <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="Toggle menu">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">A tradition of quality</div><h1>Bringing the goodness of mustard to your table.</h1>
+  <p>Welcome to Dev Shree Enterprises. Explore our mustard oil products and connect with us for product details, availability and business enquiries.</p>
+  <div class="actions"><a class="btn btn-gold" href="#products">EXPLORE PRODUCTS</a><a class="btn btn-outline" href="#contact">CONTACT US</a></div></div>
+  <div class="hero-art" aria-label="Illustration of a mustard oil bottle"><div class="halo"><div class="bottle"></div><span class="art-leaf leaf1">🌿</span><span class="art-leaf leaf2">🌱</span></div></div>
+</div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+  <div class="about-visual"><div class="grain">🌾</div><span>DEV SHREE ENTERPRISES</span></div>
+  <div class="about-copy"><div class="eyebrow">About our business</div><h2>Rooted in tradition. Focused on quality.</h2>
+  <p>Dev Shree Enterprises is a business built around mustard oil products and customer relationships. We believe in clear product information, dependable service and treating every enquiry with care.</p>
+  <p>Get in touch to learn about our products, packaging and availability. We look forward to connecting with you.</p>
+  <div class="checks"><div class="check">Customer-first service</div><div class="check">Product information</div><div class="check">Business enquiries</div><div class="check">Quality-focused approach</div></div>
+  </div>
+</div></section>
+<section id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Our Products & Services</h2><p>Contact us for current product sizes, pricing and availability.</p></div>
+  <div class="products-grid">
+    <article class="product"><div class="product-art"><div class="mini-bottle"></div></div><div class="product-body"><h3>Mustard Oil</h3><p>Explore our mustard oil offering. Contact us for packaging options and product details.</p></div></article>
+    <article class="product"><div class="product-art"><div class="mini-bottle" style="transform:scale(1.15)"></div></div><div class="product-body"><h3>Bulk Enquiries</h3><p>Have a shop, distributor or bulk requirement? Send us your enquiry.</p></div></article>
+    <article class="product"><div class="product-art"><div class="mini-bottle" style="transform:scale(.82)"></div></div><div class="product-body"><h3>Customer Support</h3><p>Need product information or assistance? We are happy to hear from you.</p></div></article>
+  </div>
+</div></section>
+<section class="gallery" id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">A closer look</div><h2>Photo Gallery</h2><p>Replace these design panels with your real product, bottle and business photographs.</p></div>
+  <div class="gallery-grid"><div class="tile"><span>Mustard Oil</span></div><div class="tile"><span>Our Products</span></div><div class="tile"><span>Packaging</span></div><div class="tile"><span>Our Business</span></div><div class="tile"><span>Get in Touch</span></div></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">We'd love to hear from you</div><h2>Contact Dev Shree Enterprises</h2><p>For product details, availability or business enquiries, send us a message.</p></div>
+  <div class="contact-grid"><div class="contact-info">
+    <h3 style="font:26px Georgia;color:#f1d58b">Let's connect</h3>
+    <p>Use the enquiry form or contact us directly using the business details below. Update the placeholders with your official contact information before publishing.</p>
+    <div class="contact-line"><b>Phone / WhatsApp</b><span>ADD YOUR BUSINESS NUMBER</span></div>
+    <div class="contact-line"><b>Business address</b><span>ADD YOUR FULL BUSINESS ADDRESS</span></div>
+    <div class="contact-line"><b>Business hours</b><span>ADD YOUR WORKING HOURS</span></div>
+  </div>
+  <form onsubmit="sendEnquiry(event)"><h3 style="font:24px Georgia;margin:0">Send an enquiry</h3>
+    <div><label for="name">Your name</label><input id="name" required placeholder="Enter your name"></div>
+    <div><label for="phone">Phone number</label><input id="phone" required placeholder="Enter your phone number"></div>
+    <div><label for="message">Message</label><textarea id="message" required placeholder="How can we help?"></textarea></div>
+    <button class="submit" type="submit">SEND VIA WHATSAPP</button>
+    <small style="color:#6e756b">This form opens WhatsApp after you add your business number in the website code.</small>
+  </form></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Dev Shree Enterprises. All rights reserved.</span><span>Made with care • Premium business website</span></div></footer>
+<script>
+  // IMPORTANT: Replace the placeholder below with your WhatsApp number including country code.
+  // Example format for India: 91 followed by your 10-digit mobile number. Do not include + or spaces.
+  const WHATSAPP_NUMBER = "ADD_NUMBER_HERE";
+  document.getElementById("year").textContent = new Date().getFullYear();
+  function sendEnquiry(event){
+    event.preventDefault();
+    const name=document.getElementById("name").value.trim();
+    const phone=document.getElementById("phone").value.trim();
+    const message=document.getElementById("message").value.trim();
+    if(WHATSAPP_NUMBER==="ADD_NUMBER_HERE"){
+      alert("Please add your WhatsApp number in the website code first. See the README file.");
+      return;
+    }
+    const text=encodeURIComponent("Hello Dev Shree Enterprises!\\nName: "+name+"\\nPhone: "+phone+"\\nEnquiry: "+message);
+    window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+text,"_blank");
+  }
+</script>
+</body>
+</html>
